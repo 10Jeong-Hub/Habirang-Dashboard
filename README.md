@@ -27,7 +27,7 @@
 1. GitHub → **+** → **New repository** → 예: `habirang-worklog` → **Public** → **Create repository**
 2. **uploading an existing file** → 이 폴더의 파일을 **모두** 끌어다 놓기 → **Commit changes**
 3. **Settings → Pages** → Branch **main / (root)** → **Save**
-4. 1~2분 뒤 주소: `https://<GitHub아이디>.github.io/habirang-worklog/`
+4. 1~2분 뒤 주소: `https://<GitHub아이디>.github.io/Habirang-Dashboard/`
 
 이미 올린 저장소가 있으면 `index.html` · `README.md` · 아이콘 파일을 덮어 올리면 됩니다.
 
